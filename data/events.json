@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-11-26",
+ "refreshed": "2026-11-30",
  "tours": [
   {
    "id": "maiden",
@@ -439,15 +439,15 @@
   {
    "id": "froth",
    "artist": "Froth & Fury Fest",
-   "support": "Knocked Loose (headline), Clutch, Alpha Wolf, Paleface Swiss, Carpenter Brut, Igorrr, Propagandhi, Counterparts, Corrosion of Conformity, Deicide, Terror, Death Angel, Cancer Bats, Heriot, Dark Angel, Death To All, Fox Lake, Sierra Veins, 28 Days, Truth Corroded, The Berzerker, Ratsalad, Raccoon City, Stressed, Feel The Pain, Arse, Guantanamo Bay City Rollers, Oath of Damnation",
+   "support": "Knocked Loose (headline), Clutch, Alpha Wolf, Paleface Swiss, Carpenter Brut, Igorrr, Propagandhi, Counterparts, Corrosion of Conformity, Deicide, Terror, Death Angel, Cancer Bats, Heriot, Dark Angel, Death To All, Fox Lake, Sierra Veins, 28 Days, Truth Corroded, The Berzerker, Ratsalad, Raccoon City, Stressed, Feel The Pain, Arse, Guantanamo Bay City Rollers, Oath of Damnation, Kitchen Witch, Blinder, Ecdysis, Hell Machine, Theurgy, TV Therapy",
    "genre": "Festival",
    "tag": "core",
    "status": "on-sale",
    "sale": "Early bird 22 Jul, general sale 24 Jul, 9am ACST. All ages, licensed.",
    "ticketUrl": "https://www.frothandfuryfest.com/",
    "ticketLabel": "Froth & Fury",
-   "src": "https://www.wallofsoundau.com/news/froth-and-fury-2nd-announcement-2027",
-   "note": "Second of three lineup waves is out. Wayside have pulled out.",
+   "src": "https://bluntmag.com.au/news/froth-furys-final-six-bands-are-all-south-australian/",
+   "note": "Full lineup announced: the last six spots went to South Australian bands, including Path to Fury winners Hell Machine, Theurgy and TV Therapy. Wayside have pulled out. Under-10s get in free.",
    "shows": [
     {
      "d": "2027-01-30",
@@ -5447,6 +5447,90 @@
      "venue": "The Triffid"
     }
    ]
+  },
+  {
+   "id": "haloeffect27",
+   "artist": "The Halo Effect",
+   "support": "",
+   "genre": "Melodic death metal",
+   "gb": [
+    "extreme"
+   ],
+   "tier": "major",
+   "added": "2026-11-30",
+   "tag": "core",
+   "status": "on-sale",
+   "sale": "Promoter presale from Fri 27 Nov, 9am local time. General sale Mon 30 Nov, 9am local time. The Phoenix; Moshtix (Adelaide), Oztix (Melbourne, Sydney, Brisbane).",
+   "ticketUrl": "https://thephoenix.au/the-halo-effect-2027/",
+   "ticketLabel": "The Phoenix",
+   "src": "https://heavymag.com.au/the-halo-effect-announce-australian-tour/",
+   "note": "First Australian tour for the Gothenburg band of former In Flames members, fronted by Dark Tranquillity's Mikael Stanne, behind second album March of the Unheard. Supports to be announced.",
+   "shows": [
+    {
+     "d": "2027-05-25",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Lion Arts Factory",
+     "url": "https://moshtix.com.au/v2/event/the-halo-effect/202898",
+     "label": "Moshtix"
+    },
+    {
+     "d": "2027-05-27",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Max Watts",
+     "url": "https://tickets.oztix.com.au/outlet/event/6e174bdd-408f-4be3-a3c0-a65762f337bd",
+     "label": "Oztix"
+    },
+    {
+     "d": "2027-05-28",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar",
+     "url": "https://tickets.oztix.com.au/outlet/event/cddf1aec-fe25-435a-b192-b664a47e9328",
+     "label": "Oztix"
+    },
+    {
+     "d": "2027-05-29",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Crowbar",
+     "url": "https://tickets.oztix.com.au/outlet/event/edbaa720-69d9-43e9-9102-95435a757a9b",
+     "label": "Oztix"
+    }
+   ]
+  },
+  {
+   "id": "bonjovi27",
+   "artist": "Bon Jovi",
+   "support": "",
+   "genre": "Hard rock",
+   "gb": [
+    "alt"
+   ],
+   "tier": "major",
+   "added": "2026-11-30",
+   "tag": "adjacent",
+   "status": "on-sale",
+   "sale": "On sale now. Fan and PayPal presales ran 20 and 21 Oct; general sale opened Fri 23 Oct. TEG Dainty.",
+   "ticketUrl": "https://mixdownmag.com.au/news/bon-jovi-announce-australian-stadium-shows-for-forever-tour-2027/",
+   "ticketLabel": "Tour details",
+   "src": "https://mixdownmag.com.au/news/bon-jovi-announce-australian-stadium-shows-for-forever-tour-2027/",
+   "note": "Forever Tour stadium shows, the band's first in Australia in eight years. Melbourne and Sydney only so far. Support to be announced.",
+   "shows": [
+    {
+     "d": "2027-03-04",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Marvel Stadium"
+    },
+    {
+     "d": "2027-03-11",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Accor Stadium"
+    }
+   ]
   }
  ],
  "sales": [
@@ -5619,6 +5703,12 @@
    "text": "General sale, 9am local time. Destroy All Lines."
   },
   {
+   "at": "2026-11-27T09:00:00+11:00",
+   "tour": "haloeffect27",
+   "kind": "Presale",
+   "text": "Promoter presale, 9am local time. The Phoenix."
+  },
+  {
    "at": "2026-11-27T10:00:00+11:00",
    "tour": "babylasagna27",
    "kind": "General sale",
@@ -5629,6 +5719,12 @@
    "tour": "billyidol27",
    "kind": "General sale",
    "text": "General sale, 11am local time. Live Nation."
+  },
+  {
+   "at": "2026-11-30T09:00:00+11:00",
+   "tour": "haloeffect27",
+   "kind": "General sale",
+   "text": "General sale, 9am local time. The Phoenix."
   }
  ],
  "watch": [
