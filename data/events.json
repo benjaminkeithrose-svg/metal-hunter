@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-11-30",
+ "refreshed": "2026-12-03",
  "tours": [
   {
    "id": "maiden",
@@ -1448,7 +1448,7 @@
   {
    "id": "igorrr27",
    "artist": "Igorrr",
-   "support": "",
+   "support": "Blindfolded and Led to the Woods",
    "genre": "Avant-garde metal",
    "tag": "core",
    "status": "on-sale",
@@ -1462,6 +1462,12 @@
      "city": "Brisbane",
      "st": "QLD",
      "venue": "The Triffid"
+    },
+    {
+     "d": "2027-02-04",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "170 Russell"
     },
     {
      "d": "2027-02-05",
@@ -1480,7 +1486,8 @@
     "prog"
    ],
    "tier": "major",
-   "added": "2026-10-22"
+   "added": "2026-10-22",
+   "note": "Second Melbourne show added (4 Feb). New Zealand tech-death band Blindfolded and Led to the Woods join as support."
   },
   {
    "id": "president27",
@@ -5531,6 +5538,135 @@
      "venue": "Accor Stadium"
     }
    ]
+  },
+  {
+   "id": "bls27",
+   "artist": "Black Label Society",
+   "support": "Zakk Sabbath",
+   "genre": "Heavy metal / hard rock",
+   "gb": [
+    "heavy",
+    "alt"
+   ],
+   "tier": "major",
+   "added": "2026-12-03",
+   "tag": "adjacent",
+   "status": "upcoming",
+   "sale": "Mastercard presale Thu 3 Dec, 11am local time; Live Nation presale Fri 4 Dec, 11am local time; general sale Mon 7 Dec, 12pm local time. Live Nation.",
+   "ticketUrl": "https://www.livenation.com.au/",
+   "ticketLabel": "Live Nation",
+   "src": "https://au.rollingstone.com/music/music-news/black-label-society-australian-tour-tickets-dates-103869/",
+   "note": "Zakk Wylde's band return for their first Australian tour since 2015, with his Black Sabbath tribute trio Zakk Sabbath as special guests.",
+   "shows": [
+    {
+     "d": "2027-05-05",
+     "city": "Fremantle",
+     "st": "WA",
+     "venue": "Metropolis Fremantle"
+    },
+    {
+     "d": "2027-05-07",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Hindley Street Music Hall"
+    },
+    {
+     "d": "2027-05-08",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Festival Hall"
+    },
+    {
+     "d": "2027-05-11",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Enmore Theatre"
+    },
+    {
+     "d": "2027-05-13",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Fortitude Music Hall"
+    }
+   ]
+  },
+  {
+   "id": "fasterpussycat27",
+   "artist": "Faster Pussycat + Gilby Clarke",
+   "support": "Heaven; local supports Electric State (Perth), Audio Reign (Adelaide), Karly Jewell (Melbourne), Whiteford (Sydney), Dellacoma (Brisbane)",
+   "genre": "Glam / hard rock",
+   "gb": [
+    "alt"
+   ],
+   "tier": "major",
+   "added": "2026-12-03",
+   "tag": "adjacent",
+   "status": "on-sale",
+   "sale": "On sale now. General sale opened Thu 26 Nov, 10am AEST. xMusic.",
+   "ticketUrl": "https://xmusic.au/tours",
+   "ticketLabel": "xMusic",
+   "src": "https://heavymag.com.au/faster-pussycat-and-gilby-clarke-bring-the-sleaze-down-under/",
+   "note": "Sunset Strip Oz Rock Tour: LA sleaze rockers Faster Pussycat with former Guns N' Roses guitarist Gilby Clarke.",
+   "shows": [
+    {
+     "d": "2027-02-24",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "Rosemount Hotel"
+    },
+    {
+     "d": "2027-02-25",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Lion Arts Factory"
+    },
+    {
+     "d": "2027-02-26",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "The Croxton"
+    },
+    {
+     "d": "2027-02-27",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Metro Social"
+    },
+    {
+     "d": "2027-02-28",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Soapbox Beer"
+    }
+   ]
+  },
+  {
+   "id": "shredfest27",
+   "artist": "Shredfest 2027",
+   "support": "Harlott, Witchgrinder, Bonesaw, In Malice's Wake, Nicolas Cage Fighter, Killrazer, Pestilent Doom, Giant, Monoliyth, Pyrefly, Head in a Jar, Executor, Laceration Mantra, Aeon Nexus, Vyrion, Flesh Torrent, RVNNT, Towers Below, Warpseer, Ember",
+   "genre": "Underground metal festival",
+   "gb": [
+    "heavy",
+    "extreme"
+   ],
+   "aus": true,
+   "tier": "scene",
+   "added": "2026-12-03",
+   "tag": "aus",
+   "status": "on-sale",
+   "sale": "Limited early-bird tickets on sale now via Oztix.",
+   "ticketUrl": "https://www.oztix.com.au/",
+   "ticketLabel": "Oztix",
+   "src": "https://heavymag.com.au/shredfest-2027-first-line-up-is-a-ripper/",
+   "note": "Three-stage Brisbane festival. First line-up announced, with Bonesaw back after 15 years; the headliner and a second wave of bands are due in January.",
+   "shows": [
+    {
+     "d": "2027-04-17",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Mansfield Tavern"
+    }
+   ]
   }
  ],
  "sales": [
@@ -5725,6 +5861,30 @@
    "tour": "haloeffect27",
    "kind": "General sale",
    "text": "General sale, 9am local time. The Phoenix."
+  },
+  {
+   "at": "2026-12-03T11:00:00+11:00",
+   "tour": "bls27",
+   "kind": "Presale",
+   "text": "Mastercard presale, 11am local time. Live Nation."
+  },
+  {
+   "at": "2026-12-04T11:00:00+11:00",
+   "tour": "bls27",
+   "kind": "Presale",
+   "text": "Live Nation presale, 11am local time."
+  },
+  {
+   "at": "2026-12-07T12:00:00+11:00",
+   "tour": "bls27",
+   "kind": "General sale",
+   "text": "General sale, 12pm local time. Live Nation."
+  },
+  {
+   "at": "2026-11-26T10:00:00+10:00",
+   "tour": "fasterpussycat27",
+   "kind": "General sale",
+   "text": "General sale, 10am AEST. xMusic."
   }
  ],
  "watch": [
