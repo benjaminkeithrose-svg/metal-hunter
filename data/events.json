@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-12-10",
+ "refreshed": "2026-12-14",
  "tours": [
   {
    "id": "maiden",
@@ -1541,7 +1541,7 @@
   {
    "id": "drain27",
    "artist": "Drain",
-   "support": "TBA",
+   "support": "Secret World, Half Man (Two Seventy in Nambour)",
    "genre": "Hardcore / crossover",
    "tag": "core",
    "status": "on-sale",
@@ -1555,7 +1555,8 @@
      "d": "2027-02-23",
      "city": "Nambour",
      "st": "QLD",
-     "venue": "Black Box, The Old Ambulance Station"
+     "venue": "Black Box, The Old Ambulance Station",
+     "age": "All ages"
     },
     {
      "d": "2027-02-24",
@@ -1593,7 +1594,7 @@
    "ticketUrl": "https://heavymag.com.au/bloodbath-to-headline-melbourne-deathfest-2027/",
    "ticketLabel": "Tour details",
    "src": "https://heavymag.com.au/bloodbath-to-headline-melbourne-deathfest-2027/",
-   "note": "Two-stage, all-day event, first time at The Croxton. Brazil's Nervochaos are also billed on the Bloodbath Australian run; Perth Dethfest is on 27 Feb at the Rosemount Hotel. More dates to be announced.",
+   "note": "Two-stage, all-day event, first time at The Croxton. Brazil's Nervochaos are also billed on the Bloodbath Australian run; Perth Dethfest is listed separately. More dates to be announced.",
    "shows": [
     {
      "d": "2027-03-07",
@@ -2515,7 +2516,7 @@
   {
    "id": "propagandhi27",
    "artist": "Propagandhi",
-   "support": "",
+   "support": "Canine (Sydney), Whoroboros (Brisbane), Sage (Barwon Heads, Melbourne)",
    "genre": "Punk",
    "tag": "punk",
    "status": "on-sale",
@@ -2555,7 +2556,8 @@
     "punk"
    ],
    "tier": "major",
-   "added": "2026-10-23"
+   "added": "2026-10-23",
+   "note": "Sydney, Brisbane and Melbourne are low on tickets; Barwon Heads is selling fast."
   },
   {
    "id": "tbr27",
@@ -5717,6 +5719,239 @@
      "venue": "Metro City"
     }
    ]
+  },
+  {
+   "id": "russiancircles27",
+   "artist": "Russian Circles",
+   "support": "Slift (Sydney, Brisbane, Melbourne, Adelaide); local supports per city",
+   "genre": "Instrumental post-metal",
+   "gb": [
+    "prog"
+   ],
+   "tier": "major",
+   "added": "2026-12-14",
+   "tag": "core",
+   "status": "on-sale",
+   "sale": "On sale now via Bird's Robe (Moshtix).",
+   "ticketUrl": "https://www.birdsrobe.com/shows/russian-circles-nine-australia-amp-new-zealand-tour-2027",
+   "ticketLabel": "Bird's Robe",
+   "src": "https://themusic.com.au/news/russian-circles-announce-2027-australian-tour/WRvnTUxPTnE/05-12-26",
+   "note": "First Australian visit in three years. French psych-rock trio Slift make their Australian debut. Local supports: Tangled Thoughts of Leaving (Perth), Squat Club (Sydney), Echotide (Brisbane), Suldusk (Melbourne; one listing names Tangled Thoughts of Leaving instead).",
+   "shows": [
+    {
+     "d": "2027-03-30",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "The Rechabite",
+     "age": "18+",
+     "url": "https://moshtix.com.au/v2/event/russian-circles/203354",
+     "label": "Moshtix"
+    },
+    {
+     "d": "2027-04-01",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Metro Theatre"
+    },
+    {
+     "d": "2027-04-02",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "The Tivoli"
+    },
+    {
+     "d": "2027-04-03",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Forum Melbourne"
+    },
+    {
+     "d": "2027-04-04",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Lion Arts Factory",
+     "url": "https://moshtix.com.au/v2/event/russian-circles-slift/203237",
+     "label": "Moshtix"
+    }
+   ]
+  },
+  {
+   "id": "movements27",
+   "artist": "Movements",
+   "support": "Midrift, Wayside",
+   "genre": "Post-hardcore / emo",
+   "gb": [
+    "hc"
+   ],
+   "tier": "major",
+   "added": "2026-12-14",
+   "tag": "core",
+   "status": "upcoming",
+   "sale": "Destroy All Lines presale Tue 15 Dec, 12pm AEDT; venue presale Wed 16 Dec, 11am local time; general sale Thu 17 Dec, 11am local time.",
+   "ticketUrl": "https://www.destroyalllines.com/tours/movements-2027",
+   "ticketLabel": "Destroy All Lines",
+   "src": "https://heavymag.com.au/movements-announce-2027-australian-tour/",
+   "note": "Happier Now tour. California's Midrift play their first Australian shows; Melbourne's Wayside open.",
+   "shows": [
+    {
+     "d": "2027-07-08",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "The Tivoli",
+     "age": "All ages (licensed)"
+    },
+    {
+     "d": "2027-07-10",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Liberty Hall",
+     "age": "All ages"
+    },
+    {
+     "d": "2027-07-11",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Forum",
+     "age": "18+"
+    },
+    {
+     "d": "2027-07-14",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "The Gov"
+    },
+    {
+     "d": "2027-07-15",
+     "city": "Fremantle",
+     "st": "WA",
+     "venue": "Freo.Social"
+    }
+   ]
+  },
+  {
+   "id": "freedomoffear27",
+   "artist": "Freedom Of Fear",
+   "support": "",
+   "genre": "Death metal",
+   "gb": [
+    "extreme"
+   ],
+   "aus": true,
+   "tier": "scene",
+   "added": "2026-12-14",
+   "tag": "aus",
+   "status": "on-sale",
+   "sale": "On sale now via the band's tour page. Gold Coast via Oztix.",
+   "ticketUrl": "https://www.freedomoffear.com.au/tour",
+   "ticketLabel": "Freedom Of Fear",
+   "src": "https://bluntmag.com.au/music/freedom-of-fear-duskhymne-australian-tour-2027/",
+   "note": "Duskhymne album launch tour (album out 19 Feb 2027). Ulverstone is part of Brewcifixion Fest.",
+   "shows": [
+    {
+     "d": "2027-02-27",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Lion Arts Factory",
+     "age": "All ages"
+    },
+    {
+     "d": "2027-03-12",
+     "city": "Frankston",
+     "st": "VIC",
+     "venue": "Singing Bird Studio",
+     "age": "All ages"
+    },
+    {
+     "d": "2027-03-13",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "The Tote"
+    },
+    {
+     "d": "2027-03-25",
+     "city": "Hobart",
+     "st": "TAS",
+     "venue": "Moonah Arts Centre"
+    },
+    {
+     "d": "2027-03-26",
+     "city": "Ulverstone",
+     "st": "TAS",
+     "venue": "Island State Brewing – The Pier",
+     "age": "All ages"
+    },
+    {
+     "d": "2027-03-27",
+     "city": "Launceston",
+     "st": "TAS",
+     "venue": "The Royal Oak Hotel"
+    },
+    {
+     "d": "2027-04-01",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "La La La's"
+    },
+    {
+     "d": "2027-04-02",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-04-03",
+     "city": "Newcastle",
+     "st": "NSW",
+     "venue": "Hamilton Station Hotel"
+    },
+    {
+     "d": "2027-04-09",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-04-10",
+     "city": "Gold Coast",
+     "st": "QLD",
+     "venue": "Vinnies Dive",
+     "url": "https://vinniesdive.oztix.com.au/outlet/event/cbec9f8a-8b5b-4835-9198-e5ce0708e680",
+     "label": "Oztix"
+    },
+    {
+     "d": "2027-04-24",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "Milk Bar"
+    }
+   ]
+  },
+  {
+   "id": "perthdethfest27",
+   "artist": "Perth Dethfest 2027",
+   "support": "Bloodbath, Nervochaos, Ashen, Allocer, Iniquitous Monolith, Woewarden, Cold Fate, Kimura",
+   "genre": "Death metal festival",
+   "gb": [
+    "extreme"
+   ],
+   "tier": "major",
+   "added": "2026-12-14",
+   "tag": "core",
+   "status": "on-sale",
+   "conf": "verify",
+   "sale": "On sale now via Your Mate Bookings.",
+   "ticketUrl": "https://themusic.com.au/gigs/perth-dethfest-2027/4UiInb81_lE",
+   "ticketLabel": "Event details",
+   "src": "https://themusic.com.au/gigs/perth-dethfest-2027/4UiInb81_lE",
+   "note": "Afternoon event from 3pm. Sweden's Bloodbath and Brazil's Nervochaos head the bill. Lineup from a single event listing; check the ticket page.",
+   "shows": [
+    {
+     "d": "2027-02-27",
+     "city": "North Perth",
+     "st": "WA",
+     "venue": "Rosemount Hotel"
+    }
+   ]
   }
  ],
  "sales": [
@@ -5953,6 +6188,30 @@
    "tour": "nfgtrio27",
    "kind": "General sale",
    "text": "General sale, 11am local time. Destroy All Lines."
+  },
+  {
+   "at": "2026-12-15T12:00:00+11:00",
+   "tour": "movements27",
+   "kind": "Presale",
+   "text": "Destroy All Lines presale, 12pm AEDT."
+  },
+  {
+   "at": "2026-12-16T11:00:00+11:00",
+   "tour": "movements27",
+   "kind": "Presale",
+   "text": "Venue presale, 11am local time."
+  },
+  {
+   "at": "2026-12-17T11:00:00+11:00",
+   "tour": "movements27",
+   "kind": "General sale",
+   "text": "General sale, 11am local time. Destroy All Lines."
+  },
+  {
+   "at": "2026-12-10T08:00:00+10:00",
+   "tour": "freedomoffear27",
+   "kind": "General sale",
+   "text": "Gold Coast show on sale, 8am AEST. Oztix."
   }
  ],
  "watch": [
@@ -5967,6 +6226,12 @@
    "text": "Hardline Media has announced three Australian shows with his band GODLIKE 4, plus three guitar clinics, in June 2027. Cities, venues and on-sale times to be announced.",
    "url": "https://heavymag.com.au/marty-friedman-announces-australian-shows/",
    "label": "Announcement"
+  },
+  {
+   "title": "Slaughter to Prevail (June 2027)",
+   "text": "Rumoured: Blunt Mag reports a June 2027 Australian tour, based on a Destroy All Lines \"Loading 2027\" teaser. Not officially announced; dates, cities and on-sale times to be confirmed.",
+   "url": "https://bluntmag.com.au/music/slaughter-to-prevail-june-2027-australian-tour/",
+   "label": "Report"
   }
  ]
 }
