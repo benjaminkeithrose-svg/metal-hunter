@@ -6,6 +6,9 @@ Tour and band data updates (the scheduled refreshes) are not versions and are no
 
 Version numbers: small fixes go 1.0 → 1.0.1, new features go 1.0 → 1.1, the store app will be 2.0.
 
+## v1.1.1 · 17 Dec 2026
+- Fixed: Pro launch sign-ups had been failing since early November because the sign-up database was paused. Sign-ups now go to a database that is kept awake daily.
+
 ## v1.1 · 27 Oct 2026
 - Age label on show cards: 18+, 16+, All ages, All ages · licensed, or 18+ floor · all-ages mezz. Left off when the rule isn't known.
 - Each date under "+ N more dates" shows its own age rule.

@@ -1,6 +1,6 @@
 # Metal Hunter documentation
 
-Version 1.1 · 27 October 2026. Update this file whenever the app, data model, scripts or automation change (see "Releasing a new version").
+Version 1.1.1 · 17 December 2026. Update this file whenever the app, data model, scripts or automation change (see "Releasing a new version").
 
 - Live site: https://benjaminkeithrose-svg.github.io/metal-hunter/
 - Repository: https://github.com/benjaminkeithrose-svg/metal-hunter
@@ -46,7 +46,7 @@ Show card parts: date block; artist (★ if a followed band is on the bill); sup
 | `t/*.html` | Generated share pages, one per tour. Never edit by hand. |
 | `scripts/validate.py` | Checks data, versions and share pages. Must pass before any push to `main`. |
 | `scripts/build_pages.py` | Builds `t/*.html` from `data/events.json`. |
-| `.github/workflows/keep-supabase-awake.yml` | Pings Supabase every 3 days so the free project isn't paused (section 7). |
+| `.github/workflows/keep-supabase-awake.yml` | Pings the sign-up database daily so the free project isn't paused (section 7). |
 | `sw.js` | Service worker: network first for site and data, cached copy for offline. Bump `CACHE` when the list of cached files changes. |
 | `manifest.webmanifest`, `icons/` | App install details and icons. `icons/og.png` is the 1200×630 link-preview image. |
 | `CHANGELOG.md` | Version history. |
@@ -85,9 +85,9 @@ How the app reads it:
 | Chosen look | Browser | `mh-look` |
 | Last version seen ("What's new") | Browser | `mh-version` |
 | Signed up for Pro (hide the form) | Browser | `mh-pro` |
-| Pro sign-ups (email, genres, states, source screen, date) | Supabase project `metal-hunter` (org Wildfire084, Sydney), table `public.pro_waitlist` | Insert-only from the site; read in the Supabase dashboard → Table Editor |
+| Pro sign-ups (email, genres, states, source screen, date) | Supabase project `wine-cellar` (shared with Ben's Wine Cellar app since v1.1.1, Sydney), table `public.pro_waitlist` | Insert-only from the site; read in the Supabase dashboard → Table Editor |
 
-The site's Supabase key is a publishable key: it can add sign-ups but cannot read them (row-level security and column grants). It can also call `ping()`, which returns the time and is used only to keep the project awake. Rows with `source = 'test'` are tests.
+The site's Supabase key is a publishable key: it can add sign-ups but cannot read them (row-level security and column grants). It can also call `keepalive()`, which updates a heartbeat row and is used only to keep the project awake. The project's own Metal Hunter database (`metal-hunter`) has been paused since November 2026 and is no longer used; the free plan allows two active projects, so the sign-up table moved into `wine-cellar` (its migration is in the wine-cellar repository). Rows with `source = 'test'` are tests.
 
 ## 6. Sharing and link previews
 
@@ -108,7 +108,7 @@ Two scheduled tasks start a fresh Claude session and push data-only changes stra
 
 Each run: update the data, give new tours `added`, run `scripts/build_pages.py`, run `scripts/validate.py`, and push only if it passes and only data, `docs/INSTRUCTIONS.md` and `t/` changed. Otherwise it opens a pull request. Ben gets a phone push when a run finishes with changes. The tasks are managed from claude.ai (scheduled tasks); they have no connectors, so a run that needs a pull request may not be able to open one and will say so in its summary.
 
-**Keeping the sign-up database awake.** Supabase pauses free projects after 7 days without traffic, and while paused Pro sign-ups fail. `.github/workflows/keep-supabase-awake.yml` (GitHub Actions) calls the database's `ping()` function every 3 days with the site's publishable key. `ping()` only returns the time; it reads and changes nothing. A failed run emails the repository owner; run it by hand from the repository's Actions tab → Keep Supabase awake → Run workflow. If the project does get paused, restore it in the Supabase dashboard. GitHub stops scheduled jobs after 60 days without repository activity, which the twice-weekly data refreshes prevent.
+**Keeping the sign-up database awake.** Supabase pauses free projects after 7 days without activity, and while paused Pro sign-ups fail. The sign-up table is in the `wine-cellar` project, which two jobs ping each day, about 12 hours apart: the wine-cellar repository's `keepalive.yml` and this repository's `.github/workflows/keep-supabase-awake.yml`. Both call `keepalive()` with the publishable key; it writes a heartbeat row, so the database does real work. A failed run emails the repository owner; run it by hand from the repository's Actions tab → Keep Supabase awake → Run workflow. If the project does get paused, restore **wine-cellar** in the Supabase dashboard. GitHub stops scheduled jobs after 60 days without repository activity, which the twice-weekly data refreshes prevent here (the wine-cellar job switches its own schedule back on). The old `ping()` job failed from 7 November 2026 because the `metal-hunter` project had been paused.
 
 The ⟳ button and reopening the app after 30 minutes compare the live site and data with the cached copy and reload if anything changed.
 

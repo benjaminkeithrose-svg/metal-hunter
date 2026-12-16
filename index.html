@@ -386,8 +386,8 @@ try{
 const save=()=>{try{localStorage.setItem("mh-me",JSON.stringify(ME))}catch(e){}};
 
 /* ---------- PRO LAUNCH SIGN-UP ----------
-   Sign-ups go to the Supabase table public.pro_waitlist. The publishable key below can only add rows; nobody can read the list through it. */
-const SB_URL="https://vqfcngqtwbloegjzqkve.supabase.co",SB_KEY="sb_publishable_bi5qFBmtOn6lcM1_PayjmQ_aQrpMQZT";
+   Sign-ups go to the Supabase table public.pro_waitlist (in the shared wine-cellar project since v1.1.1). The publishable key below can only add rows; nobody can read the list through it. */
+const SB_URL="https://wmvhewdkgskhhmcdfeql.supabase.co",SB_KEY="sb_publishable_graIsXCQauycW6NWdrikbA_Bmgmoyf2";
 /* GoatCounter visitor counter: put the site code here (the part before .goatcounter.com) to switch it on. */
 const GOATCOUNTER="";
 if(GOATCOUNTER){const g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter=`https://${GOATCOUNTER}.goatcounter.com/count`;document.head.appendChild(g)}
@@ -416,7 +416,7 @@ async function proSubmit(form){
   btn.disabled=false;
 }
 /* App version: bump with every app change, together with CHANGELOG.md and help.html (scripts/validate.py checks they match). */
-const APP_VERSION="1.1",APP_DATE="27 Oct 2026";
+const APP_VERSION="1.1.1",APP_DATE="17 Dec 2026";
 const S={tab:"shows",q:"",month:null,day:null,bq:"",bst:""};
 try{const t=new URLSearchParams(location.search).get("tab");if(["shows","calendar","presales","bands","more"].includes(t))S.tab=t}catch(e){}
 try{if(new URLSearchParams(location.search).get("tour"))S.tab="shows"}catch(e){}
