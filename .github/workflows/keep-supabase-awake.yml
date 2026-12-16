@@ -1,20 +1,32 @@
-# Supabase pauses free projects after 7 days without traffic, which stops
-# Pro sign-ups. This calls a harmless ping() function every 3 days.
-# A failed run emails the repo owner. See docs/DOCUMENTATION.md, "Automation".
+# The Pro sign-up list lives in the shared wine-cellar Supabase project
+# (v1.1.1; Ben's free plan allows two active projects). Supabase pauses a free
+# project after 7 days without activity, and while paused Pro sign-ups fail.
+# The wine-cellar repository pings it daily; this job is a second, independent
+# ping from this repository, 12 hours apart, so one missed or delayed GitHub
+# run can't let it pause. keepalive() WRITES a heartbeat row, so the database
+# does real work. A failed run emails the repo owner. See
+# docs/DOCUMENTATION.md, "Automation".
 name: Keep Supabase awake
 
 on:
   schedule:
-    - cron: "23 20 */3 * *"   # about 7am Sydney time, every 3 days
+    - cron: "41 7 * * *"   # daily, about 6:41pm Sydney time
   workflow_dispatch:
 
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping the sign-up database
+      - name: Ping the sign-up database (writes a heartbeat row)
         run: |
-          curl --fail --silent --show-error --retry 3 --retry-delay 30 \
-            -X POST "https://vqfcngqtwbloegjzqkve.supabase.co/rest/v1/rpc/ping" \
-            -H "apikey: sb_publishable_bi5qFBmtOn6lcM1_PayjmQ_aQrpMQZT" \
-            -H "Content-Type: application/json" -d '{}'
+          for i in 1 2 3 4; do
+            code=$(curl -s -o reply.txt -w '%{http_code}' -X POST \
+              "https://wmvhewdkgskhhmcdfeql.supabase.co/rest/v1/rpc/keepalive" \
+              -H "apikey: sb_publishable_graIsXCQauycW6NWdrikbA_Bmgmoyf2" \
+              -H "Content-Type: application/json" -d '{}') || code=000
+            if [ "$code" = 200 ] && grep -q '"pings"' reply.txt; then echo "Awake: $(cat reply.txt)"; exit 0; fi
+            echo "Attempt $i: HTTP $code $(cat reply.txt 2>/dev/null)"
+            sleep 45
+          done
+          echo "::error::Supabase did not answer. If the wine-cellar project is paused, restore it in the Supabase dashboard."
+          exit 1
