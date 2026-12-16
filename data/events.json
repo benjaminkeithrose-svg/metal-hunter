@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-12-14",
+ "refreshed": "2026-12-17",
  "tours": [
   {
    "id": "maiden",
@@ -5952,6 +5952,176 @@
      "venue": "Rosemount Hotel"
     }
    ]
+  },
+  {
+   "id": "mayhemmarduk27",
+   "artist": "Mayhem",
+   "support": "Marduk",
+   "genre": "Black metal",
+   "gb": [
+    "extreme"
+   ],
+   "tier": "major",
+   "added": "2026-12-17",
+   "tag": "core",
+   "status": "upcoming",
+   "sale": "General sale Thursday 17 December, 9am AEDT. Perth through Oztix; Adelaide, Melbourne, Sydney and Brisbane through Moshtix.",
+   "ticketUrl": "https://heavymag.com.au/mayhem-and-marduk-join-forces-for-australian-tour/",
+   "ticketLabel": "Tour details",
+   "src": "https://heavymag.com.au/mayhem-and-marduk-join-forces-for-australian-tour/",
+   "note": "Death Over Oceania tour, presented by Soundworks Direct. Marduk's first Australian shows in about 10 years.",
+   "shows": [
+    {
+     "d": "2027-04-13",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "Magnet House"
+    },
+    {
+     "d": "2027-04-15",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Lion Arts Factory"
+    },
+    {
+     "d": "2027-04-16",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Northcote Theatre",
+     "age": "18+"
+    },
+    {
+     "d": "2027-04-17",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Liberty Hall"
+    },
+    {
+     "d": "2027-04-19",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "The Triffid"
+    }
+   ]
+  },
+  {
+   "id": "angelsdragon27",
+   "artist": "The Angels + Dragon",
+   "support": "Electric Pandas",
+   "genre": "Hard rock",
+   "gb": [
+    "alt"
+   ],
+   "aus": true,
+   "tier": "major",
+   "added": "2026-12-17",
+   "tag": "aus",
+   "status": "on-sale",
+   "conf": "verify",
+   "sale": "On sale now through The Angels' gigs page and each venue.",
+   "ticketUrl": "https://theangels.com.au/gigs/",
+   "ticketLabel": "The Angels gigs",
+   "src": "https://bluntmag.com.au/music/the-angels-dragon-50-50-australian-tour-2027/",
+   "note": "50/50 tour: 19 shows marking 50 years of The Angels' debut album and Dragon's April Sun In Cuba. Brisbane (Mansfield Tavern, The Triffid) and Tweed Heads (Twin Towns) dates in early June to be confirmed; press listings disagree on some June dates, so check the band's gigs page.",
+   "shows": [
+    {
+     "d": "2027-05-07",
+     "city": "Forth",
+     "st": "TAS",
+     "venue": "The Forth Pub"
+    },
+    {
+     "d": "2027-05-08",
+     "city": "Hobart",
+     "st": "TAS",
+     "venue": "Odeon Theatre"
+    },
+    {
+     "d": "2027-05-14",
+     "city": "Aspendale Gardens",
+     "st": "VIC",
+     "venue": "Chelsea Heights Hotel"
+    },
+    {
+     "d": "2027-05-15",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Northcote Theatre",
+     "age": "18+"
+    },
+    {
+     "d": "2027-05-16",
+     "city": "Bellarine",
+     "st": "VIC",
+     "venue": "Bellarine Estate"
+    },
+    {
+     "d": "2027-06-10",
+     "city": "Fremantle",
+     "st": "WA",
+     "venue": "Freo.Social"
+    },
+    {
+     "d": "2027-06-11",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "Astor Theatre"
+    },
+    {
+     "d": "2027-06-12",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Hindley Street Music Hall"
+    },
+    {
+     "d": "2027-06-18",
+     "city": "Toronto",
+     "st": "NSW",
+     "venue": "Toronto Hotel"
+    },
+    {
+     "d": "2027-06-19",
+     "city": "Port Macquarie",
+     "st": "NSW",
+     "venue": "Port Macquarie Panthers"
+    },
+    {
+     "d": "2027-06-20",
+     "city": "Coffs Harbour",
+     "st": "NSW",
+     "venue": "The Hoey Moey"
+    },
+    {
+     "d": "2027-07-02",
+     "city": "Canberra",
+     "st": "ACT",
+     "venue": "Southern Cross Club, Woden"
+    },
+    {
+     "d": "2027-07-03",
+     "city": "Albury",
+     "st": "NSW",
+     "venue": "Beer Deluxe"
+    },
+    {
+     "d": "2027-07-09",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "Waves, Towradgi"
+    },
+    {
+     "d": "2027-07-10",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Metro Theatre"
+    },
+    {
+     "d": "2027-07-11",
+     "city": "The Entrance",
+     "st": "NSW",
+     "venue": "The Entrance Leagues Club"
+    }
+   ]
   }
  ],
  "sales": [
@@ -6212,6 +6382,12 @@
    "tour": "freedomoffear27",
    "kind": "General sale",
    "text": "Gold Coast show on sale, 8am AEST. Oztix."
+  },
+  {
+   "at": "2026-12-17T09:00:00+11:00",
+   "tour": "mayhemmarduk27",
+   "kind": "General sale",
+   "text": "General sale, 9am AEDT. Oztix (Perth) and Moshtix (other cities)."
   }
  ],
  "watch": [

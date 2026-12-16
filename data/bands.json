@@ -3147,8 +3147,8 @@
    "n": "Mayhem",
    "g": "black",
    "st": "none",
-   "note": "No upcoming Australian dates found in news searches on 22 Oct 2026.",
-   "src": "",
+   "note": "Australian dates on the calendar.",
+   "src": "https://heavymag.com.au/mayhem-and-marduk-join-forces-for-australian-tour/",
    "named": false,
    "confirmed": true
   },
@@ -3182,9 +3182,9 @@
   {
    "n": "Marduk",
    "g": "black",
-   "st": "elsewhere",
-   "note": "Europe, Sep to Oct 2026, plus festivals. Last in Australia in 2015.",
-   "src": "https://www.eventworld.com/marduk-tickets/performer/10815",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://heavymag.com.au/mayhem-and-marduk-join-forces-for-australian-tour/",
    "named": false,
    "confirmed": true
   },
@@ -12513,6 +12513,14 @@
    "st": "none",
    "note": "Australian dates on the calendar.",
    "src": "https://mixdownmag.com.au/news/bon-jovi-announce-australian-stadium-shows-for-forever-tour-2027/"
+  },
+  {
+   "n": "The Angels",
+   "g": "ausalt",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://bluntmag.com.au/music/the-angels-dragon-50-50-australian-tour-2027/",
+   "aus": true
   }
  ],
  "buckets": [
