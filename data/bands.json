@@ -11091,8 +11091,8 @@
    "n": "Fallweather",
    "g": "auscore",
    "st": "none",
-   "note": "Supported August Burns Red across Australia, Sep to Oct 2026.",
-   "src": "https://countrytown.com/gigs/august-burns-red-season-of-surrender-aus-tour-2026/kIb5wtxORLk",
+   "note": "Australian dates on the calendar (supporting Silent Planet, Melbourne, Feb 2027). Supported August Burns Red across Australia, Sep to Oct 2026.",
+   "src": "https://bluntmag.com.au/music/silent-planet-add-an-australian-headline-show-with-fallweather-and-liar/",
    "named": false,
    "confirmed": true,
    "aus": true,
@@ -12094,9 +12094,9 @@
   {
    "n": "Hard-Ons",
    "g": "auspunk",
-   "st": "none",
-   "note": "Australian dates on the calendar.",
-   "src": "",
+   "st": "signal",
+   "note": "March 2027 tour with Jerry A postponed; it now starts 1 July 2027, new dates to be announced.",
+   "src": "https://heavymag.com.au/hard-ons-with-jerry-a-tour-postponed-until-july-2027/",
    "named": false,
    "confirmed": true,
    "aus": true
