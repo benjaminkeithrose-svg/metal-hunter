@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-12-21",
+ "refreshed": "2026-12-24",
  "tours": [
   {
    "id": "maiden",
@@ -1607,15 +1607,15 @@
   {
    "id": "dethfest27",
    "artist": "Melbourne Dethfest 2027",
-   "support": "Bloodbath (headline), more international acts TBA",
+   "support": "Bloodbath (headline), Nervochaos, Stalker, Fuck I'm Dead, Ashen, In Malice's Wake, Writhing, Trepacide",
    "genre": "Death metal festival",
    "tag": "core",
-   "status": "upcoming",
-   "sale": "Tickets and full lineup to come.",
+   "status": "on-sale",
+   "sale": "On sale now through Your Mate Bookings.",
    "ticketUrl": "https://heavymag.com.au/bloodbath-to-headline-melbourne-deathfest-2027/",
    "ticketLabel": "Tour details",
    "src": "https://heavymag.com.au/bloodbath-to-headline-melbourne-deathfest-2027/",
-   "note": "Two-stage, all-day event, first time at The Croxton. Brazil's Nervochaos are also billed on the Bloodbath Australian run; Perth Dethfest is listed separately. More dates to be announced.",
+   "note": "Two-stage, all-day event, first time at The Croxton. Bloodbath's other Australian shows and Perth Dethfest are listed separately.",
    "shows": [
     {
      "d": "2027-03-07",
@@ -1732,7 +1732,7 @@
   {
    "id": "citizen27",
    "artist": "Citizen",
-   "support": "Drug Church",
+   "support": "Drug Church, Antenna (Brisbane, Sydney, Melbourne), Blinder (Adelaide), Gloam (Perth)",
    "genre": "Emo / post-hardcore",
    "tag": "core",
    "status": "on-sale",
@@ -3056,7 +3056,7 @@
    "ticketUrl": "https://thephoenix.au/",
    "ticketLabel": "The Phoenix",
    "src": "https://www.everblack.com.au/?p=35147",
-   "note": "Return tour with a new EP. They also play Froth & Fury in Adelaide on 30 Jan.",
+   "note": "Return tour with a new EP. They also play Froth & Fury in Adelaide on 30 Jan. The Brisbane show has sold out.",
    "shows": [
     {
      "d": "2027-01-27",
@@ -3086,7 +3086,8 @@
      "d": "2027-02-06",
      "city": "Brisbane",
      "st": "QLD",
-     "venue": "The Tivoli"
+     "venue": "The Tivoli",
+     "status": "sold-out"
     },
     {
      "d": "2027-02-07",
@@ -3159,7 +3160,7 @@
    "tier": "major",
    "added": "2026-11-04",
    "tag": "core",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Destroy All Lines presale Mon 9 Nov, 10am AEDT. General sale Wed 11 Nov, 10am local time in each city.",
    "ticketUrl": "https://www.destroyalllines.com/tours/converge",
    "ticketLabel": "Destroy All Lines",
@@ -3743,7 +3744,7 @@
    "tier": "major",
    "added": "2026-11-12",
    "tag": "core",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Presale Fri 13 Nov, 9am local time (sign up at ThePhoenix.au). General sale Mon 16 Nov, 9am local time.",
    "ticketUrl": "https://thephoenix.au/devin-townsend-2027/",
    "ticketLabel": "ThePhoenix.au",
@@ -3805,7 +3806,7 @@
    "tier": "scene",
    "added": "2026-11-12",
    "tag": "aus",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Destroy All Lines presale Mon 16 Nov, 10am local time. General sale Thu 19 Nov, 10am local time.",
    "ticketUrl": "https://www.destroyalllines.com/tours/future-static-2027",
    "ticketLabel": "Destroy All Lines",
@@ -3853,7 +3854,7 @@
    "tier": "major",
    "added": "2026-11-12",
    "tag": "adjacent",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "General sale Fri 13 Nov, 10am AEDT via slowcrush.org.",
    "ticketUrl": "https://slowcrush.org/",
    "ticketLabel": "Slow Crush",
@@ -3905,8 +3906,8 @@
    "tier": "major",
    "added": "2026-11-12",
    "tag": "aus",
-   "status": "upcoming",
-   "sale": "Mailing-list early bird on now. General sale Thu 12 Nov, 10am AEDT.",
+   "status": "on-sale",
+   "sale": "General sale Thu 12 Nov, 10am AEDT.",
    "ticketUrl": "https://musicfeeds.com.au/news/waax-announce-femme-values-australian-tour-championing-women-emerging-artists/",
    "ticketLabel": "Tour details",
    "src": "https://musicfeeds.com.au/news/waax-announce-femme-values-australian-tour-championing-women-emerging-artists/",
@@ -4339,7 +4340,7 @@
    "tier": "scene",
    "added": "2026-11-19",
    "tag": "aus",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Presale Tue 24 Nov, 10am local time. General sale Thu 26 Nov, 10am local time. Destroy All Lines.",
    "ticketUrl": "https://www.destroyalllines.com/",
    "ticketLabel": "Destroy All Lines",
@@ -4387,7 +4388,7 @@
    "tier": "major",
    "added": "2026-11-19",
    "tag": "folk",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "General sale Fri 20 Nov, 1pm local time. Live Nation.",
    "ticketUrl": "https://www.livenation.com.au/",
    "ticketLabel": "Live Nation",
@@ -4451,7 +4452,7 @@
    "tier": "major",
    "added": "2026-11-19",
    "tag": "core",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Destroy All Lines presale Wed 18 Nov, 9am local time. General sale Fri 20 Nov, 9am local time.",
    "ticketUrl": "https://www.destroyalllines.com/tours/casey",
    "ticketLabel": "Destroy All Lines",
@@ -4503,12 +4504,12 @@
    "tier": "major",
    "added": "2026-11-19",
    "tag": "aus",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Artist presale Wed 18 Nov, 9am AEDT. Presale Thu 19 Nov, 12pm AEDT. General sale Fri 20 Nov, 11am local time. Destroy All Lines.",
    "ticketUrl": "https://www.destroyalllines.com/",
    "ticketLabel": "Destroy All Lines",
    "src": "https://musicfeeds.com.au/news/thornhill-announce-mammoth-2027-summer-slam-regional-australian-tour/",
-   "note": "Summer Slam regional tour, ending at Surf's Up, a festival curated by Thornhill in St Kilda.",
+   "note": "Summer Slam regional tour, ending at Surf's Up!, a festival curated by Thornhill in St Kilda (listed separately).",
    "shows": [
     {
      "d": "2027-01-27",
@@ -4809,19 +4810,45 @@
    "tier": "major",
    "added": "2026-11-19",
    "tag": "core",
-   "status": "upcoming",
-   "conf": "verify",
-   "sale": "Brutefest tickets on sale. On-sale times for the other shows to be announced.",
-   "ticketUrl": "https://heavymag.com.au/aura-noir-and-midnight-unite-for-australian-tour/",
-   "ticketLabel": "Tour details",
-   "src": "https://heavymag.com.au/aura-noir-and-midnight-unite-for-australian-tour/",
-   "note": "Necro Metal Supremacy tour, April 2027. They co-headline Brutefest in Melbourne, with Aura Noir playing Black Thrash Attack and Midnight playing Satanic Royalty in full. Brisbane, Canberra and Sydney dates and venues to be announced.",
+   "status": "on-sale",
+   "sale": "On sale now through Your Mate Bookings and Oztix. Brutefest has a waiting list only.",
+   "ticketUrl": "https://yourmatebookings.com/tours/auranoir_midnight/",
+   "ticketLabel": "Your Mate Bookings",
+   "src": "https://bluntmag.com.au/news/aura-noir-and-midnight-announce-five-date-australian-tour-for-2027/",
+   "note": "Necro Metal Supremacy tour. Midnight play Satanic Royalty in full every night; Aura Noir mark 30 years of Black Thrash Attack. They co-headline Brutefest in Melbourne, which has sold out, and a second show at The Tote was added the night before.",
    "shows": [
+    {
+     "d": "2027-04-21",
+     "city": "Canberra",
+     "st": "ACT",
+     "venue": "The Baso"
+    },
+    {
+     "d": "2027-04-22",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-04-23",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "The Tote, Collingwood (added show)",
+     "url": "https://thetotehotel.oztix.com.au/outlet/event/da03f170-1bfa-4262-99c1-e63ac0f13d91",
+     "label": "Oztix"
+    },
     {
      "d": "2027-04-24",
      "city": "Melbourne",
      "st": "VIC",
-     "venue": "Brutefest, The Tote, Collingwood"
+     "venue": "Brutefest, The Tote, Collingwood",
+     "status": "sold-out"
+    },
+    {
+     "d": "2027-04-25",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Crowbar"
     }
    ]
   },
@@ -4889,7 +4916,7 @@
    "tier": "major",
    "added": "2026-11-23",
    "tag": "adjacent",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Presale Tue 24 Nov, 12pm local time. General sale Thu 26 Nov, 12pm local time. Metropolis Touring.",
    "ticketUrl": "https://metropolistouring.com/l7/",
    "ticketLabel": "Metropolis Touring",
@@ -4939,7 +4966,7 @@
    "tier": "major",
    "added": "2026-11-23",
    "tag": "adjacent",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Presale Tue 24 Nov, 9am local time (sign up at Destroy All Lines). General sale Thu 26 Nov, 9am local time. $74.90.",
    "ticketUrl": "https://www.destroyalllines.com/tours/red-leather",
    "ticketLabel": "Destroy All Lines",
@@ -4973,7 +5000,7 @@
    "support": "Gloryhammer (not Townsville)",
    "tier": "major",
    "added": "2026-11-26",
-   "status": "upcoming",
+   "status": "on-sale",
    "id": "alestorm27",
    "artist": "Alestorm",
    "genre": "Pirate metal / power metal",
@@ -5042,7 +5069,7 @@
    "support": "Colorblind",
    "tier": "major",
    "added": "2026-11-26",
-   "status": "upcoming",
+   "status": "on-sale",
    "id": "windwalkers27",
    "artist": "Wind Walkers",
    "genre": "Metalcore / post-hardcore",
@@ -5050,7 +5077,7 @@
     "core"
    ],
    "tag": "core",
-   "sale": "Presale on now (from Wed 25 Nov, 9am local time, Destroy All Lines). General sale Fri 27 Nov, 9am local time. $74.90.",
+   "sale": "Presale opened (Wed 25 Nov, 9am local time, Destroy All Lines). General sale Fri 27 Nov, 9am local time. $74.90.",
    "ticketUrl": "https://www.destroyalllines.com/tours/wind-walkers",
    "ticketLabel": "Destroy All Lines",
    "src": "https://heavymag.com.au/wind-walkers-announce-debut-australian-tour/",
@@ -5097,7 +5124,7 @@
    "support": "",
    "tier": "major",
    "added": "2026-11-26",
-   "status": "upcoming",
+   "status": "on-sale",
    "id": "babylasagna27",
    "artist": "Baby Lasagna",
    "genre": "Alt rock / metal crossover",
@@ -5105,7 +5132,7 @@
     "alt"
    ],
    "tag": "adjacent",
-   "sale": "Presale on now (from Wed 25 Nov, Destroy All Lines). General sale Fri 27 Nov, 10am local time.",
+   "sale": "Presale opened (Wed 25 Nov, Destroy All Lines). General sale Fri 27 Nov, 10am local time.",
    "ticketUrl": "https://www.destroyalllines.com/",
    "ticketLabel": "Destroy All Lines",
    "src": "https://heavymag.com.au/baby-lasagna-announce-debut-australian-tour/",
@@ -5135,7 +5162,7 @@
    "support": "",
    "tier": "major",
    "added": "2026-11-26",
-   "status": "upcoming",
+   "status": "on-sale",
    "id": "billyidol27",
    "artist": "Billy Idol",
    "genre": "Punk rock / hard rock",
@@ -5144,7 +5171,7 @@
     "alt"
    ],
    "tag": "adjacent",
-   "sale": "Artist presale on now (from Wed 25 Nov, 10am, 48 hours). Live Nation presale Thu 26 Nov, 10am (24 hours). General sale Fri 27 Nov, 11am local time.",
+   "sale": "Artist presale opened (Wed 25 Nov, 10am, 48 hours). Live Nation presale Thu 26 Nov, 10am (24 hours). General sale Fri 27 Nov, 11am local time.",
    "ticketUrl": "https://www.livenation.com.au/",
    "ticketLabel": "Live Nation",
    "src": "https://heavymag.com.au/billy-idol-announces-april-australian-tour/",
@@ -5484,7 +5511,7 @@
    "tier": "major",
    "added": "2026-12-03",
    "tag": "adjacent",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Mastercard presale Thu 3 Dec, 11am local time; Live Nation presale Fri 4 Dec, 11am local time; general sale Mon 7 Dec, 12pm local time. Live Nation.",
    "ticketUrl": "https://www.livenation.com.au/",
    "ticketLabel": "Live Nation",
@@ -5612,7 +5639,7 @@
    "tier": "major",
    "added": "2026-12-07",
    "tag": "punk",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Destroy All Lines presale Tue 8 Dec, 11am local time; venue presale Thu 10 Dec, 11am local time; general sale Fri 11 Dec, 11am local time.",
    "ticketUrl": "https://www.destroyalllines.com/tours/celebrating-30-years",
    "ticketLabel": "Destroy All Lines",
@@ -5717,7 +5744,7 @@
    "tier": "major",
    "added": "2026-12-14",
    "tag": "core",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "Destroy All Lines presale Tue 15 Dec, 12pm AEDT; venue presale Wed 16 Dec, 11am local time; general sale Thu 17 Dec, 11am local time.",
    "ticketUrl": "https://www.destroyalllines.com/tours/movements-2027",
    "ticketLabel": "Destroy All Lines",
@@ -5895,7 +5922,7 @@
    "tier": "major",
    "added": "2026-12-17",
    "tag": "core",
-   "status": "upcoming",
+   "status": "on-sale",
    "sale": "General sale Thursday 17 December, 9am AEDT. Perth through Oztix; Adelaide, Melbourne, Sydney and Brisbane through Moshtix.",
    "ticketUrl": "https://heavymag.com.au/mayhem-and-marduk-join-forces-for-australian-tour/",
    "ticketLabel": "Tour details",
@@ -6079,6 +6106,676 @@
      "st": "VIC",
      "venue": "Northcote Social Club",
      "age": "18+"
+    }
+   ]
+  },
+  {
+   "id": "cancerbats27",
+   "artist": "Cancer Bats",
+   "support": "Heriot (not Perth), Mannequin Death Squad and Totally Unicorn (BAT FEST shows), Blood Oath (Melbourne)",
+   "genre": "Hardcore / sludge",
+   "gb": [
+    "hc",
+    "doom"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "core",
+   "status": "on-sale",
+   "sale": "Destroy All Lines presale opened Mon 12 Oct. General sale opened Wed 14 Oct. Froth & Fury tickets are sold separately.",
+   "ticketUrl": "https://www.destroyalllines.com/",
+   "ticketLabel": "Destroy All Lines",
+   "src": "https://bluntmag.com.au/news/cancer-bats-announce-2027-australian-tour-with-heriot-and-two-bat-fest-events/",
+   "note": "Give Me Dirt tour, their first Australian visit since 2024. Melbourne and the Sunshine Coast are BAT FEST mini-festivals curated by the band. They also play Froth & Fury in Adelaide on 30 January (listed separately).",
+   "shows": [
+    {
+     "d": "2027-01-28",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "Amplifier Bar"
+    },
+    {
+     "d": "2027-01-31",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "BAT FEST, Corner Hotel"
+    },
+    {
+     "d": "2027-02-02",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "La La La's"
+    },
+    {
+     "d": "2027-02-03",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-02-04",
+     "city": "Newcastle",
+     "st": "NSW",
+     "venue": "Hamilton Station Hotel"
+    },
+    {
+     "d": "2027-02-05",
+     "city": "Byron Bay",
+     "st": "NSW",
+     "venue": "Arts Factory"
+    },
+    {
+     "d": "2027-02-06",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-02-07",
+     "city": "Sunshine Coast",
+     "st": "QLD",
+     "venue": "BAT FEST, Kings Beach Tavern"
+    }
+   ]
+  },
+  {
+   "id": "bloodbath27",
+   "artist": "Bloodbath",
+   "support": "Nervochaos",
+   "genre": "Death metal",
+   "gb": [
+    "extreme"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "core",
+   "status": "on-sale",
+   "sale": "On sale since Thu 29 Oct through Your Mate Bookings, Oztix and Moshtix.",
+   "ticketUrl": "https://yourmatebookings.com/tours/bloodbath_nervochaos/",
+   "ticketLabel": "Your Mate Bookings",
+   "src": "https://bluntmag.com.au/music/bloodbath-nervochaos-australian-tour-2027/",
+   "note": "First Australian visit since 2019. The tour also includes Perth Dethfest (27 February) and Melbourne Dethfest (7 March), both listed separately.",
+   "shows": [
+    {
+     "d": "2027-02-28",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Lion Arts Factory"
+    },
+    {
+     "d": "2027-03-02",
+     "city": "Hobart",
+     "st": "TAS",
+     "venue": "Altar"
+    },
+    {
+     "d": "2027-03-04",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-03-05",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-03-06",
+     "city": "Canberra",
+     "st": "ACT",
+     "venue": "The Baso"
+    }
+   ]
+  },
+  {
+   "id": "battlesnake27",
+   "artist": "Battlesnake",
+   "support": "",
+   "genre": "Heavy metal",
+   "gb": [
+    "heavy"
+   ],
+   "aus": true,
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "aus",
+   "status": "on-sale",
+   "sale": "Presale opened Thu 15 Oct, 10am. General sale opened Fri 16 Oct, 10am.",
+   "ticketUrl": "https://tickets.oztix.com.au/outlet/event/a96ebb46-ee05-44b5-bf80-8238068e3bcd",
+   "ticketLabel": "Oztix",
+   "src": "https://musicfeeds.com.au/news/battlesnake-unleash-new-single-bog-bringer-announce-2027-album-australian-tour/",
+   "note": "Tour for the new album Bogpocalypse and the Annihilation of Lucifer, out 19 February. Tickets are through Oztix or Moshtix depending on the city.",
+   "shows": [
+    {
+     "d": "2027-02-12",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "La La La's"
+    },
+    {
+     "d": "2027-02-13",
+     "city": "Hobart",
+     "st": "TAS",
+     "venue": "Altar"
+    },
+    {
+     "d": "2027-02-18",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-02-19",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-02-20",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Max Watts"
+    },
+    {
+     "d": "2027-02-26",
+     "city": "Newcastle",
+     "st": "NSW",
+     "venue": "Hamilton Station Hotel"
+    }
+   ]
+  },
+  {
+   "id": "pintglass27",
+   "artist": "Pintglass",
+   "support": "Body Prison (all dates), I Choose Violence, Theurgy HC (Adelaide), Nicolas Cage Fighter, Nembutolik (Melbourne), Caution, Accelerated Suffering (Sydney), Deathrow, Pray 4 Me (Brisbane)",
+   "genre": "Deathcore / beatdown",
+   "gb": [
+    "core",
+    "hc"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "core",
+   "status": "on-sale",
+   "sale": "On sale since Thu 22 Oct, 9am AEDT. Moshtix (Adelaide) and Oztix (Melbourne, Sydney, Brisbane).",
+   "ticketUrl": "https://www.oztix.com.au/",
+   "ticketLabel": "Oztix",
+   "src": "https://heavymag.com.au/pintglass-announce-local-support-for-australian-shows/",
+   "note": "First Australian tour for the UK 'geezacore' band.",
+   "shows": [
+    {
+     "d": "2027-03-18",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "The Ed Castle",
+     "url": "https://www.moshtix.com.au/v2/event/pintglass-%E2%80%98fly-in-fck-off%E2%80%99-australian-tour-2027-with-guests-body-prison/201482",
+     "label": "Moshtix"
+    },
+    {
+     "d": "2027-03-19",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Max Watts"
+    },
+    {
+     "d": "2027-03-20",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-03-21",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Crowbar"
+    }
+   ]
+  },
+  {
+   "id": "martyfriedman27",
+   "artist": "Marty Friedman",
+   "support": "",
+   "genre": "Instrumental metal / shred",
+   "gb": [
+    "heavy",
+    "prog"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "core",
+   "status": "on-sale",
+   "sale": "General sale opened Tue 17 Nov, 11am AEDT. Hardline Media.",
+   "ticketUrl": "https://www.hardlinemedia.net/",
+   "ticketLabel": "Hardline Media",
+   "src": "https://metal-roos.com.au/marty-friedman-live-drama-in-australia-june-2027-tour/",
+   "note": "Live Drama In Australia tour with his Japanese band, the Godlike 4. Separate guitar clinics: Factory Floor, Sydney (10 June), The Corner, Melbourne (12 June, 2pm) and The Gov, Adelaide (13 June, 2pm).",
+   "shows": [
+    {
+     "d": "2027-06-11",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar",
+     "url": "https://tickets.oztix.com.au/outlet/event/d3ef8803-f068-4a30-ae93-674a4b51ef39",
+     "label": "Oztix"
+    },
+    {
+     "d": "2027-06-12",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Corner Hotel"
+    },
+    {
+     "d": "2027-06-13",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "The Gov",
+     "url": "https://tickets.oztix.com.au/outlet/event/a2c671d2-88ee-4523-9b28-98c054c17654",
+     "label": "Oztix"
+    }
+   ]
+  },
+  {
+   "id": "newjunkcity27",
+   "artist": "New Junk City + Amends",
+   "support": "",
+   "genre": "Melodic punk",
+   "gb": [
+    "punk"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "punk",
+   "status": "on-sale",
+   "sale": "On sale now. The ticket seller varies by city.",
+   "ticketUrl": "https://tonedeaf.thebrag.com/new-junk-city-amends-australian-tour-tickets-dates",
+   "ticketLabel": "Tour details",
+   "src": "https://tonedeaf.thebrag.com/new-junk-city-amends-australian-tour-tickets-dates",
+   "note": "First Australian tour for Atlanta's New Junk City, with Sydney's Amends on every date. Presented by Blood Sweat & Beers.",
+   "shows": [
+    {
+     "d": "2027-03-18",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Black Bear Lodge"
+    },
+    {
+     "d": "2027-03-19",
+     "city": "Newcastle",
+     "st": "NSW",
+     "venue": "Hamilton Station Hotel"
+    },
+    {
+     "d": "2027-03-20",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "The Chippo"
+    },
+    {
+     "d": "2027-03-21",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "La La La's"
+    },
+    {
+     "d": "2027-03-24",
+     "city": "Canberra",
+     "st": "ACT",
+     "venue": "The Baso"
+    },
+    {
+     "d": "2027-03-26",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "The Ed Castle"
+    },
+    {
+     "d": "2027-03-27",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Bergy Bandroom, Brunswick",
+     "url": "https://tickets.oztix.com.au/outlet/event/7f42ef41-5f65-4408-b00a-5d6289fdb160",
+     "label": "Oztix"
+    }
+   ]
+  },
+  {
+   "id": "amyl27",
+   "artist": "Amyl and the Sniffers",
+   "support": "WAAX (Brisbane), Southeast Desert Metal (Brisbane, Fremantle), GRUB (Fremantle), BARKAA, Xiao Xiao (Sydney), Spike Fuck, Techno 666 (St Kilda), West Thebarton, Rosie and the Posies (Adelaide)",
+   "genre": "Punk",
+   "gb": [
+    "punk"
+   ],
+   "aus": true,
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "aus",
+   "status": "on-sale",
+   "sale": "General sale opened Fri 16 Oct, 9am local time (Brisbane, Fremantle, St Kilda). The added St Kilda and Adelaide shows are on sale now. Tickets through the band's official website.",
+   "ticketUrl": "https://musicfeeds.com.au/news/amyl-and-the-sniffers-expand-2027-australian-summer-tour/",
+   "ticketLabel": "Tour details",
+   "src": "https://musicfeeds.com.au/news/amyl-and-the-sniffers-expand-2027-australian-summer-tour/",
+   "note": "Outdoor summer run plus an all-ages Adelaide show. The first St Kilda show has sold out. $5 from every ticket goes to charity.",
+   "shows": [
+    {
+     "d": "2027-02-26",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "On the Banks"
+    },
+    {
+     "d": "2027-02-28",
+     "city": "Fremantle",
+     "st": "WA",
+     "venue": "Palace Foreshore"
+    },
+    {
+     "d": "2027-03-04",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Golden Hour, Bondi Beach"
+    },
+    {
+     "d": "2027-03-07",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Palace Foreshore, St Kilda",
+     "status": "sold-out"
+    },
+    {
+     "d": "2027-03-08",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Palace Foreshore, St Kilda (added show)"
+    },
+    {
+     "d": "2027-03-10",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Thebarton Theatre",
+     "age": "All ages"
+    }
+   ]
+  },
+  {
+   "id": "freethrow27",
+   "artist": "Free Throw",
+   "support": "Ben Quad, Sunbleached (not Perth)",
+   "genre": "Emo",
+   "gb": [
+    "hc"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "core",
+   "status": "on-sale",
+   "sale": "General sale opened Wed 7 Oct, 10am local time. Destroy All Lines.",
+   "ticketUrl": "https://www.destroyalllines.com/",
+   "ticketLabel": "Destroy All Lines",
+   "src": "https://bluntmag.com.au/music/free-throw-australian-tour-2027-ben-quad-sunbleached/",
+   "note": "Ben Quad's first Australian shows.",
+   "shows": [
+    {
+     "d": "2027-01-23",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "The Triffid",
+     "age": "18+"
+    },
+    {
+     "d": "2027-01-24",
+     "city": "Newcastle",
+     "st": "NSW",
+     "venue": "Hamilton Station Hotel",
+     "age": "18+"
+    },
+    {
+     "d": "2027-01-25",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Factory Theatre",
+     "age": "All ages (licensed)"
+    },
+    {
+     "d": "2027-01-27",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "Dicey Rileys",
+     "age": "18+"
+    },
+    {
+     "d": "2027-01-28",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "170 Russell",
+     "age": "18+"
+    },
+    {
+     "d": "2027-01-29",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Lion Arts Factory",
+     "age": "All ages (licensed)"
+    },
+    {
+     "d": "2027-01-30",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "Amplifier Bar",
+     "age": "18+"
+    }
+   ]
+  },
+  {
+   "id": "surfsup27",
+   "artist": "Surf's Up! Festival 2027",
+   "support": "Thornhill (headline), Stand Atlantic, Alpha Wolf, Sace6, Justice for the Damned, Varials, Headwreck, Bloom, Blinder",
+   "genre": "Metalcore festival",
+   "gb": [
+    "core",
+    "alt"
+   ],
+   "aus": true,
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "aus",
+   "status": "on-sale",
+   "sale": "Presale opened Thu 5 Nov, 10am AEDT. General sale opened Fri 6 Nov, 11am AEDT. Destroy All Lines and Oztix.",
+   "ticketUrl": "https://tickets.oztix.com.au/outlet/event/69e3e94a-ceba-4fa0-8823-48de4175d977",
+   "ticketLabel": "Oztix",
+   "src": "https://bluntmag.com.au/music/thornhill-surfs-up-festival-2027-lineup-tickets/",
+   "note": "Beachside festival curated by Thornhill, and the last stop of their Summer Slam tour.",
+   "shows": [
+    {
+     "d": "2027-02-20",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Riviera Beach Club, St Kilda",
+     "age": "18+"
+    }
+   ]
+  },
+  {
+   "id": "lookout27",
+   "artist": "LOOKOUT 2027",
+   "support": "LIVE, Stone Temple Pilots, 4 Non Blondes (not Perth), Magic Dirt, The Living End (Perth)",
+   "genre": "90s alt rock festival",
+   "gb": [
+    "alt"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "adjacent",
+   "status": "on-sale",
+   "sale": "General sale opened Wed 2 Sep, 1pm local time (Perth: Wed 7 Oct, 1pm local time).",
+   "ticketUrl": "https://www.lookouttour.com.au/",
+   "ticketLabel": "LOOKOUT",
+   "src": "https://musicfeeds.com.au/news/live-stone-temple-pilots-4-non-blondes-lead-lookout-2027-australian-tour/",
+   "note": "Travelling festival of 90s alternative rock. In Perth, The Living End replace 4 Non Blondes.",
+   "shows": [
+    {
+     "d": "2027-03-04",
+     "city": "Perth",
+     "st": "WA",
+     "venue": "Kings Park & Botanic Garden"
+    },
+    {
+     "d": "2027-03-06",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "Adelaide Entertainment Centre"
+    },
+    {
+     "d": "2027-03-07",
+     "city": "Bendigo",
+     "st": "VIC",
+     "venue": "Bendigo Racecourse"
+    },
+    {
+     "d": "2027-03-10",
+     "city": "Canberra",
+     "st": "ACT",
+     "venue": "AIS Arena"
+    },
+    {
+     "d": "2027-03-11",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Rod Laver Arena"
+    },
+    {
+     "d": "2027-03-13",
+     "city": "Mornington",
+     "st": "VIC",
+     "venue": "Mornington Racecourse"
+    },
+    {
+     "d": "2027-03-17",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "WIN Entertainment Centre"
+    },
+    {
+     "d": "2027-03-18",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Afterpay Arena"
+    },
+    {
+     "d": "2027-03-20",
+     "city": "Hunter Valley",
+     "st": "NSW",
+     "venue": "Roche Estate"
+    },
+    {
+     "d": "2027-03-21",
+     "city": "Gold Coast",
+     "st": "QLD",
+     "venue": "Kurrawa Park, Broadbeach"
+    },
+    {
+     "d": "2027-03-24",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Brisbane Entertainment Centre"
+    }
+   ]
+  },
+  {
+   "id": "maidenunited27",
+   "artist": "Maiden uniteD",
+   "support": "",
+   "genre": "Acoustic Iron Maiden project",
+   "gb": [
+    "heavy"
+   ],
+   "tier": "major",
+   "added": "2026-12-24",
+   "tag": "adjacent",
+   "status": "on-sale",
+   "sale": "On sale since Wed 4 Nov through Your Mate Bookings and Oztix.",
+   "ticketUrl": "https://yourmatebookings.com/tours/maiden-united/",
+   "ticketLabel": "Your Mate Bookings",
+   "src": "https://metal-roos.com.au/maiden-united-announces-april-may-2027-australian-tour/",
+   "note": "Acoustic versions of Iron Maiden songs, with former Maiden guitarist Dennis Stratton. First Australian tour.",
+   "shows": [
+    {
+     "d": "2027-04-29",
+     "city": "Canberra",
+     "st": "ACT",
+     "venue": "The Baso"
+    },
+    {
+     "d": "2027-04-30",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Crowbar"
+    },
+    {
+     "d": "2027-05-01",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "Northcote Social Club"
+    }
+   ]
+  },
+  {
+   "id": "segfest27",
+   "artist": "Seg Fest 2027",
+   "support": "Segression (headline), Toe To Toe, Mortality, Our Last Enemy, Deprivation, Topnovil, PistonFist, Backhand, The Witching Hour, Skarmekal",
+   "genre": "Heavy / hardcore festival",
+   "gb": [
+    "heavy",
+    "hc",
+    "punk"
+   ],
+   "aus": true,
+   "tier": "scene",
+   "added": "2026-12-24",
+   "tag": "aus",
+   "status": "on-sale",
+   "sale": "On sale now through Moshtix. Early bird $55.50, general admission $65.50, plus booking fee.",
+   "ticketUrl": "https://moshtix.com.au/v2/event/segfest-2027-w-segression-toe-to-toe-mortality-our-last-enemy-more/200366",
+   "ticketLabel": "Moshtix",
+   "src": "https://heavymag.com.au/seg-fest-2027-ft-segression-and-more-to-hit-waves-next-may/",
+   "note": "First edition, marking 30 years of Segression in their home town. One stage, 1pm to 10pm.",
+   "shows": [
+    {
+     "d": "2027-05-15",
+     "city": "Wollongong",
+     "st": "NSW",
+     "venue": "Waves, Towradgi",
+     "age": "18+"
+    }
+   ]
+  },
+  {
+   "id": "scorchedearth27",
+   "artist": "Scorched Earth",
+   "support": "Dreadnaught, Frankenbok, The Ascended, Se Bon Ki Ra, Headbore, Alterdrive",
+   "genre": "Heavy metal festival",
+   "gb": [
+    "heavy",
+    "extreme"
+   ],
+   "aus": true,
+   "tier": "scene",
+   "added": "2026-12-24",
+   "tag": "aus",
+   "status": "on-sale",
+   "sale": "On sale now through Moshtix.",
+   "ticketUrl": "https://www.moshtix.com.au/v2/event/scorched-earth-w-dreadnaught-se-bon-ki-ra-frankenbok-the-ascended-headbo/198107",
+   "ticketLabel": "Moshtix",
+   "src": "https://heavymag.com.au/se-bon-ki-ra-rising-from-the-ashes-for-scorched-earth/",
+   "note": "Six-band bill with Se Bon Ki Ra's first show in five years. Doors 5pm.",
+   "shows": [
+    {
+     "d": "2027-01-16",
+     "city": "Adelaide",
+     "st": "SA",
+     "venue": "UniBar Adelaide",
+     "age": "All ages"
     }
    ]
   }
@@ -6347,6 +7044,60 @@
    "tour": "mayhemmarduk27",
    "kind": "General sale",
    "text": "General sale, 9am AEDT. Oztix (Perth) and Moshtix (other cities)."
+  },
+  {
+   "at": "2026-10-07T10:00:00+11:00",
+   "tour": "freethrow27",
+   "kind": "General sale",
+   "text": "General sale, 10am local time. Destroy All Lines."
+  },
+  {
+   "at": "2026-10-15T10:00:00+11:00",
+   "tour": "battlesnake27",
+   "kind": "Presale",
+   "text": "Presale, 10am."
+  },
+  {
+   "at": "2026-10-16T10:00:00+11:00",
+   "tour": "battlesnake27",
+   "kind": "General sale",
+   "text": "General sale, 10am."
+  },
+  {
+   "at": "2026-10-16T09:00:00+11:00",
+   "tour": "amyl27",
+   "kind": "General sale",
+   "text": "General sale, 9am local time (Brisbane, Fremantle, St Kilda)."
+  },
+  {
+   "at": "2026-10-22T09:00:00+11:00",
+   "tour": "pintglass27",
+   "kind": "General sale",
+   "text": "General sale, 9am AEDT. Moshtix (Adelaide) and Oztix (other cities)."
+  },
+  {
+   "at": "2026-10-29T09:00:00+11:00",
+   "tour": "bloodbath27",
+   "kind": "General sale",
+   "text": "General sale, 9am. Your Mate Bookings."
+  },
+  {
+   "at": "2026-11-05T10:00:00+11:00",
+   "tour": "surfsup27",
+   "kind": "Presale",
+   "text": "Destroy All Lines and Oztix presale, 10am AEDT."
+  },
+  {
+   "at": "2026-11-06T11:00:00+11:00",
+   "tour": "surfsup27",
+   "kind": "General sale",
+   "text": "General sale, 11am AEDT."
+  },
+  {
+   "at": "2026-11-17T11:00:00+11:00",
+   "tour": "martyfriedman27",
+   "kind": "General sale",
+   "text": "General sale, 11am AEDT. Hardline Media."
   }
  ],
  "watch": [
@@ -6354,12 +7105,6 @@
    "title": "Knotfest Australia 2027",
    "text": "Slipknot's festival sat out 2026 and organisers said it would return in 2027. No dates, venues, lineup or on-sale times yet, and Slipknot's announced 2027 shows have no Australian dates so far.",
    "url": "https://au.rollingstone.com/music/music-news/knotfest-australia-confirms-brief-hiatus-return-in-2027-83777",
-   "label": "Announcement"
-  },
-  {
-   "title": "Marty Friedman (June 2027)",
-   "text": "Hardline Media has announced three Australian shows with his band GODLIKE 4, plus three guitar clinics, in June 2027. Cities, venues and on-sale times to be announced.",
-   "url": "https://heavymag.com.au/marty-friedman-announces-australian-shows/",
    "label": "Announcement"
   },
   {
@@ -6372,12 +7117,6 @@
    "title": "Hard-Ons with Jerry A (July 2027)",
    "text": "The 13-date March 2027 tour has been postponed while Jerry A recovers from knee surgery. The tour now starts on 1 July 2027; new dates and venues to be announced.",
    "url": "https://heavymag.com.au/hard-ons-with-jerry-a-tour-postponed-until-july-2027/",
-   "label": "Announcement"
-  },
-  {
-   "title": "New Junk City + Amends (March 2027)",
-   "text": "Atlanta punk band New Junk City and Sydney's Amends have announced an east coast tour for March 2027, presented by Blood Sweat & Beers. Dates, venues and on-sale times to be announced.",
-   "url": "https://heavymag.com.au/new-junk-city-and-amends-announce-east-coast-2027-tour/",
    "label": "Announcement"
   }
  ]

@@ -7395,7 +7395,7 @@
    "n": "Cancer Bats",
    "g": "hc",
    "st": "none",
-   "note": "Playing Froth & Fury 2027 (on the calendar).",
+   "note": "Australian dates on the calendar.",
    "src": "https://www.wallofsoundau.com/news/froth-and-fury-2nd-announcement-2027",
    "named": false,
    "confirmed": true
@@ -7404,7 +7404,7 @@
    "n": "Heriot",
    "g": "hc",
    "st": "none",
-   "note": "Playing Froth & Fury 2027 (on the calendar).",
+   "note": "Australian dates on the calendar.",
    "src": "https://www.wallofsoundau.com/news/froth-and-fury-2nd-announcement-2027",
    "named": false,
    "confirmed": true
@@ -10084,7 +10084,7 @@
    "n": "Headbore",
    "g": "ausdeath",
    "st": "none",
-   "note": "Played Metal On Murray, Mar 2026.",
+   "note": "Australian dates on the calendar.",
    "src": "https://www.thenote.com.au/news/metal-on-murray-2026-lineup",
    "named": false,
    "confirmed": true,
@@ -10665,8 +10665,8 @@
    "n": "Thy Art Is Murder",
    "g": "auscore",
    "st": "none",
-   "note": "On Hellbound II (Jan 2027). US tour spring 2026; no Australian headline tour announced.",
-   "src": "https://blabbermouth.net/news/thy-art-is-murder-to-headline-spring-2026-chaos-carnage-u-s-tour",
+   "note": "On Hellbound II (Jan 2027). Played a short run of Australian club shows with new vocalist Jerry Grimefeld in late 2026.",
+   "src": "https://metal-roos.com.au/thy-art-is-murder-introduce-new-vocalist-announce-australian-tour-dates/",
    "named": false,
    "confirmed": true,
    "aus": true
@@ -10830,8 +10830,8 @@
   {
    "n": "Justice for the Damned",
    "g": "auscore",
-   "st": "signal",
-   "note": "A March headline tour presented by beastmode was reported; year not confirmed.",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
    "src": "https://heavymag.com.au/justice-for-the-damned-with-first-new-music-in-4-years-announce-tour/",
    "named": false,
    "confirmed": true,
@@ -11080,7 +11080,7 @@
    "n": "Blood Oath",
    "g": "auscore",
    "st": "none",
-   "note": "Named one of 15 emerging Aussie acts for 2026.",
+   "note": "Australian dates on the calendar.",
    "src": "https://www.wallofsoundau.com/news/15-emerging-aussie-acts-to-watch-in-2026",
    "named": false,
    "confirmed": true,
@@ -11146,7 +11146,7 @@
    "n": "I Choose Violence",
    "g": "auscore",
    "st": "none",
-   "note": "Supported Kraanium, Apr 2026.",
+   "note": "Australian dates on the calendar.",
    "src": "https://www.thenote.com.au/news/kraanium-australian-new-zealand-tour-2026",
    "named": false,
    "confirmed": true,
@@ -11616,7 +11616,7 @@
    "n": "Body Prison",
    "g": "aushc",
    "st": "none",
-   "note": "Supported Fear Factory in Melbourne, May 2026.",
+   "note": "Australian dates on the calendar.",
    "src": "https://www.thenote.com.au/news/local-supports-revealed-for-fear-factorys-australian-and-new-zealand-tour-2026",
    "named": false,
    "confirmed": true,
@@ -11737,12 +11737,11 @@
    "n": "Battlesnake",
    "g": "ausdoom",
    "st": "none",
-   "note": "No national tour announced.",
-   "src": "",
+   "note": "Australian dates on the calendar.",
+   "src": "https://musicfeeds.com.au/news/battlesnake-unleash-new-single-bog-bringer-announce-2027-album-australian-tour/",
    "named": false,
    "confirmed": true,
-   "aus": true,
-   "scene": true
+   "aus": true
   },
   {
    "n": "Holy Serpent",
@@ -12045,7 +12044,7 @@
    "n": "Amyl and the Sniffers",
    "g": "auspunk",
    "st": "none",
-   "note": "No current tour found.",
+   "note": "Australian dates on the calendar.",
    "src": "",
    "named": false,
    "confirmed": true,
@@ -12104,9 +12103,9 @@
   {
    "n": "The Chats",
    "g": "auspunk",
-   "st": "elsewhere",
-   "note": "Supporting Social Distortion and Descendents in North America, Sep 2026.",
-   "src": "https://ma.to/event/social-distortion-descendents-23-sep-2026",
+   "st": "none",
+   "note": "17-date Australian tour ended 13 Dec 2026; new album Half Cut due 5 Mar 2027.",
+   "src": "https://musicfeeds.com.au/news/the-chats-announce-new-album-half-cut-massive-17-date-australian-tour/",
    "named": false,
    "confirmed": true,
    "aus": true
@@ -12190,7 +12189,7 @@
    "n": "Totally Unicorn",
    "g": "auspunk",
    "st": "none",
-   "note": "No current tour found.",
+   "note": "Australian dates on the calendar.",
    "src": "",
    "named": false,
    "confirmed": true,
@@ -12360,15 +12359,15 @@
   {
    "n": "Marty Friedman",
    "g": "heavy",
-   "st": "signal",
-   "note": "Three Australian shows announced for June 2027 (Hardline Media); dates to come.",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
    "src": "https://heavymag.com.au/marty-friedman-announces-australian-shows/"
   },
   {
    "n": "Segression",
    "g": "ausheavy",
    "st": "none",
-   "note": "Seen on Metal in the Mountains (Beechworth, Nov 2026).",
+   "note": "Australian dates on the calendar.",
    "src": "https://heavymag.com.au/metal-in-the-mountains-prepares-to-hit-beechworth-this-weekend/",
    "aus": true,
    "scene": true
@@ -12521,6 +12520,100 @@
    "note": "Australian dates on the calendar.",
    "src": "https://bluntmag.com.au/music/the-angels-dragon-50-50-australian-tour-2027/",
    "aus": true
+  },
+  {
+   "n": "Pintglass",
+   "g": "deathcore",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://heavymag.com.au/pintglass-announce-local-support-for-australian-shows/"
+  },
+  {
+   "n": "Nervochaos",
+   "g": "death",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://bluntmag.com.au/music/bloodbath-nervochaos-australian-tour-2027/"
+  },
+  {
+   "n": "New Junk City",
+   "g": "skate",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://tonedeaf.thebrag.com/new-junk-city-amends-australian-tour-tickets-dates"
+  },
+  {
+   "n": "Amends",
+   "g": "auspunk",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://tonedeaf.thebrag.com/new-junk-city-amends-australian-tour-tickets-dates",
+   "aus": true,
+   "scene": true
+  },
+  {
+   "n": "Free Throw",
+   "g": "emo",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://bluntmag.com.au/music/free-throw-australian-tour-2027-ben-quad-sunbleached/"
+  },
+  {
+   "n": "Ben Quad",
+   "g": "emo",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://bluntmag.com.au/music/free-throw-australian-tour-2027-ben-quad-sunbleached/"
+  },
+  {
+   "n": "Maiden uniteD",
+   "g": "heavy",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://metal-roos.com.au/maiden-united-announces-april-may-2027-australian-tour/"
+  },
+  {
+   "n": "Stone Temple Pilots",
+   "g": "altheavy",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://musicfeeds.com.au/news/live-stone-temple-pilots-4-non-blondes-lead-lookout-2027-australian-tour/"
+  },
+  {
+   "n": "Dreadnaught",
+   "g": "ausheavy",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://heavymag.com.au/se-bon-ki-ra-rising-from-the-ashes-for-scorched-earth/",
+   "aus": true,
+   "scene": true
+  },
+  {
+   "n": "Frankenbok",
+   "g": "ausheavy",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://heavymag.com.au/se-bon-ki-ra-rising-from-the-ashes-for-scorched-earth/",
+   "aus": true,
+   "scene": true
+  },
+  {
+   "n": "Se Bon Ki Ra",
+   "g": "ausheavy",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://heavymag.com.au/se-bon-ki-ra-rising-from-the-ashes-for-scorched-earth/",
+   "aus": true,
+   "scene": true
+  },
+  {
+   "n": "Our Last Enemy",
+   "g": "ausalt",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://heavymag.com.au/seg-fest-2027-ft-segression-and-more-to-hit-waves-next-may/",
+   "aus": true,
+   "scene": true
   }
  ],
  "buckets": [
