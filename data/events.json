@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-12-24",
+ "refreshed": "2026-12-28",
  "tours": [
   {
    "id": "maiden",
@@ -5552,8 +5552,8 @@
   },
   {
    "id": "fasterpussycat27",
-   "artist": "Faster Pussycat + Gilby Clarke",
-   "support": "Heaven; local supports Electric State (Perth), Audio Reign (Adelaide), Karly Jewell (Melbourne), Whiteford (Sydney), Dellacoma (Brisbane)",
+   "artist": "BulletBoys + Gilby Clarke",
+   "support": "",
    "genre": "Glam / hard rock",
    "gb": [
     "alt"
@@ -5562,38 +5562,38 @@
    "added": "2026-12-03",
    "tag": "adjacent",
    "status": "on-sale",
-   "sale": "On sale now. General sale opened Thu 26 Nov, 10am AEST. xMusic.",
+   "sale": "Tickets for the new dates go on sale Mon 28 Dec through xMusic. Tickets already bought for the February shows are honoured, or can be refunded.",
    "ticketUrl": "https://xmusic.au/tours",
    "ticketLabel": "xMusic",
-   "src": "https://heavymag.com.au/faster-pussycat-and-gilby-clarke-bring-the-sleaze-down-under/",
-   "note": "Sunset Strip Oz Rock Tour: LA sleaze rockers Faster Pussycat with former Guns N' Roses guitarist Gilby Clarke.",
+   "src": "https://heavymag.com.au/gilby-clarke-still-loud-still-dangerous/",
+   "note": "Sunset Strip Oz Rock Tour, moved from February to March and April. The original BulletBoys line-up replaces Faster Pussycat, who withdrew for personal reasons. Adelaide and Sydney have new venues. Supports for the new dates to be confirmed.",
    "shows": [
     {
-     "d": "2027-02-24",
+     "d": "2027-03-31",
      "city": "Perth",
      "st": "WA",
      "venue": "Rosemount Hotel"
     },
     {
-     "d": "2027-02-25",
+     "d": "2027-04-01",
      "city": "Adelaide",
      "st": "SA",
-     "venue": "Lion Arts Factory"
+     "venue": "TIA Live"
     },
     {
-     "d": "2027-02-26",
+     "d": "2027-04-02",
      "city": "Melbourne",
      "st": "VIC",
      "venue": "The Croxton"
     },
     {
-     "d": "2027-02-27",
+     "d": "2027-04-03",
      "city": "Sydney",
      "st": "NSW",
-     "venue": "Metro Social"
+     "venue": "Paddo Diggers"
     },
     {
-     "d": "2027-02-28",
+     "d": "2027-04-04",
      "city": "Brisbane",
      "st": "QLD",
      "venue": "Soapbox Beer"
@@ -6778,6 +6778,76 @@
      "age": "All ages"
     }
    ]
+  },
+  {
+   "id": "ratsalad27",
+   "artist": "Ratsalad",
+   "support": "",
+   "genre": "Punk",
+   "gb": [
+    "punk"
+   ],
+   "aus": true,
+   "tier": "scene",
+   "added": "2026-12-28",
+   "tag": "aus",
+   "status": "on-sale",
+   "conf": "verify",
+   "sale": "On sale now through the band's website.",
+   "ticketUrl": "https://ratsaladband.com",
+   "ticketLabel": "Ratsalad",
+   "src": "https://www.thenote.com.au/news/ratsalad-2027-australian-tour",
+   "note": "The WA punks also play Froth & Fury in Adelaide on 30 Jan. The Sydney date comes from one listing only, and the WA venues are to be confirmed.",
+   "shows": [
+    {
+     "d": "2027-01-24",
+     "city": "Sydney",
+     "st": "NSW",
+     "venue": "Summer Crawl (venue to be confirmed)"
+    },
+    {
+     "d": "2027-02-12",
+     "city": "Gold Coast",
+     "st": "QLD",
+     "venue": "Cooley Hotel, Coolangatta"
+    },
+    {
+     "d": "2027-02-13",
+     "city": "Brisbane",
+     "st": "QLD",
+     "venue": "Monk & Petal Festival"
+    },
+    {
+     "d": "2027-02-27",
+     "city": "Frankston",
+     "st": "VIC",
+     "venue": "Flippin' the Bird Festival, Singing Bird Studio"
+    },
+    {
+     "d": "2027-02-28",
+     "city": "Melbourne",
+     "st": "VIC",
+     "venue": "The Tote, Collingwood"
+    },
+    {
+     "d": "2027-03-19",
+     "city": "Dunsborough",
+     "st": "WA",
+     "venue": "Venue to be confirmed"
+    },
+    {
+     "d": "2027-03-20",
+     "city": "Fremantle",
+     "st": "WA",
+     "venue": "Venue to be confirmed"
+    },
+    {
+     "d": "2027-03-21",
+     "city": "Scarborough",
+     "st": "WA",
+     "venue": "Venue to be confirmed"
+    }
+   ]
   }
  ],
  "sales": [
@@ -6995,7 +7065,7 @@
    "at": "2026-11-26T10:00:00+10:00",
    "tour": "fasterpussycat27",
    "kind": "General sale",
-   "text": "General sale, 10am AEST. xMusic."
+   "text": "General sale for the original February dates, 10am AEST. xMusic."
   },
   {
    "at": "2026-12-08T11:00:00+11:00",
