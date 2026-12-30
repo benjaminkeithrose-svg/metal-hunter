@@ -240,8 +240,8 @@
    "n": "Judas Priest",
    "g": "heavy",
    "st": "elsewhere",
-   "note": "Faithkeepers European tour summer 2026; Tons of Rock and Tuska festivals in mid-2027.",
-   "src": "https://ultimateclassicrock.com/judas-priest-2027-concerts/",
+   "note": "US tour with In This Moment in spring 2027; European tour and festivals in mid-2027.",
+   "src": "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
    "named": false,
    "confirmed": true
   },
@@ -609,8 +609,8 @@
    "n": "Kreator",
    "g": "thrash",
    "st": "elsewhere",
-   "note": "Co-headlining a UK and Europe tour with Anthrax, with Testament.",
-   "src": "https://devilsgatemusic.co.uk/anthrax-kreator-announce-co-headline-uk-european-tour-with-very-special-guest-testament/",
+   "note": "Summer Krushers tour of Europe, 3 Jun to 3 Jul 2027.",
+   "src": "https://blabbermouth.net/news/kreator-announces-summer-krushers-2027-european-tour",
    "named": false,
    "confirmed": true
   },
@@ -636,8 +636,8 @@
    "n": "Overkill",
    "g": "thrash",
    "st": "elsewhere",
-   "note": "Europe and US dates in 2026. Last in Australia 2018.",
-   "src": "https://songkick.com/artists/412897/calendar",
+   "note": "European tour with Forbidden in Oct and Nov 2027. Last in Australia 2018.",
+   "src": "https://blabbermouth.net/news/overkill-announces-october-november-2027-european-tour-with-forbidden-and-kryn",
    "named": false,
    "confirmed": true
   },
@@ -5739,8 +5739,8 @@
    "n": "Staind",
    "g": "nu",
    "st": "elsewhere",
-   "note": "Break the Cycle 25th-anniversary US tour 2026.",
-   "src": "https://loudwire.com/new-rock-metal-tours-announced-jan-30-feb-5-2026/",
+   "note": "North America in Mar and Apr 2027, then the UK and Europe in Jun 2027.",
+   "src": "https://www.jambase.com/article/staind-tour-dates-2027-break-the-cycle",
    "named": false,
    "confirmed": true
   },
@@ -7062,8 +7062,8 @@
    "n": "Madball",
    "g": "hc",
    "st": "elsewhere",
-   "note": "Only the Hard Tour in Europe, plus North and Central America, 2026.",
-   "src": "https://www.stereoboard.com/Madball-tickets",
+   "note": "North American dates from Jan 2027.",
+   "src": "https://metalinjection.net/tour-dates/madball-northwest-2027-tour-dates",
    "named": false,
    "confirmed": true
   },
@@ -8727,8 +8727,8 @@
    "n": "Peter and the Test Tube Babies",
    "g": "punk77",
    "st": "none",
-   "note": "No current tour found.",
-   "src": "",
+   "note": "Australian dates on the calendar.",
+   "src": "https://tickets.oztix.com.au/outlet/event/7d077905-83b8-4cee-bfa3-1591968b2eec",
    "named": false,
    "confirmed": true
   },
@@ -10259,8 +10259,8 @@
    "n": "Lagerstein",
    "g": "ausblack",
    "st": "none",
-   "note": "Too Long Between Drinks comeback shows (Brisbane, Melbourne), Sep 2026. Nothing further announced.",
-   "src": "https://www.everblack.com.au/?p=35240",
+   "note": "One Melbourne headline show at Max Watts, 19 Feb 2027, with Witchgrinder and Pizza Death. No wider tour announced.",
+   "src": "https://www.maxwatts.com.au/",
    "named": false,
    "confirmed": true,
    "aus": true,
@@ -10674,9 +10674,9 @@
   {
    "n": "Northlane",
    "g": "auscore",
-   "st": "none",
-   "note": "Australian dates on the calendar.",
-   "src": "",
+   "st": "signal",
+   "note": "Australian tour postponed from Nov 2026 to May 2027; new dates to be announced.",
+   "src": "https://bluntmag.com.au/news/northlane-postpone-australian-tour-as-josh-smith-prioritises-health/",
    "named": false,
    "confirmed": true,
    "aus": true
@@ -12612,6 +12612,37 @@
    "st": "none",
    "note": "Australian dates on the calendar.",
    "src": "https://heavymag.com.au/seg-fest-2027-ft-segression-and-more-to-hit-waves-next-may/",
+   "aus": true,
+   "scene": true
+  },
+  {
+   "n": "Bridge The Gap",
+   "g": "skate",
+   "st": "none",
+   "note": "Australian dates on the calendar.",
+   "src": "https://peerecords.com/the-ultimate-guide-to-btgs-2027-aussie-tour/",
+   "named": false,
+   "confirmed": true
+  },
+  {
+   "n": "All Hope Remains",
+   "g": "auspunk",
+   "st": "none",
+   "note": "Supporting Bridge The Gap on every date in Mar 2027.",
+   "src": "https://peerecords.com/the-ultimate-guide-to-btgs-2027-aussie-tour/",
+   "named": false,
+   "confirmed": true,
+   "aus": true,
+   "scene": true
+  },
+  {
+   "n": "Forge HC",
+   "g": "aushc",
+   "st": "none",
+   "note": "Supporting I Killed the Prom Queen in Adelaide, 13 Jan 2027.",
+   "src": "https://tickets.oztix.com.au/outlet/event/0f0e165a-055f-45eb-8198-9425019d10d6",
+   "named": false,
+   "confirmed": true,
    "aus": true,
    "scene": true
   }
